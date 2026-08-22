@@ -70,7 +70,7 @@ def is_transaction_successful(money_received, drink_cost):
         # profit was created outside this function.
         # global allows us to modify that variable from inside
         # this function.
-        global profit
+        global profit #cant put the variable inside the function cause Everytime the function runs the value resets back to 0
 
         # Add the price of the drink to the machine's total profit.
         profit += drink_cost
